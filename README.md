@@ -37,14 +37,8 @@ The system runs completely **offline**, ensuring **data privacy**, and uses a lo
 
 ---
 
-## 📁 Project Structure
-personal_llms/
-│
-├── data/ # PDF documents
-├── vector_db/ # FAISS index files
-├── ingest.py # PDF ingestion & vector creation
-├── chat_app.py # Streamlit chat application
-└── README.md
+<img width="385" height="192" alt="image" src="https://github.com/user-attachments/assets/ae9b7e84-210f-4a9f-aa9b-b0dd13bd4467" />
+
 
 
 Install dependencies
